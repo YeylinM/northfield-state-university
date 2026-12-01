@@ -1,0 +1,1 @@
+<?php require __DIR__.'/includes/bootstrap.php'; if(current_user()) log_activity($pdo,'logout','User signed out'); $_SESSION=[]; session_destroy(); redirect('/student_portal/login.php');
